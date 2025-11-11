@@ -152,10 +152,6 @@ View the end-to-end workflow implementation:
 - **Comet ML Dashboard**: [Training Visualization](https://www.comet.com/pruthvi423186/training/0e9f977495cd414c8d084c98cd914c09?experiment-tab=panels&prevPath=)
 - Real-time training metrics and performance analysis
 
-## 📄 License
 
-[Add your license information here]
-
----
 
 **Note**: Make sure you have sufficient GPU memory if running inference on high-resolution videos.
